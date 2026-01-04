@@ -77,7 +77,7 @@ def greeting():
         speak("Good Evening sir! How are you doing?")
     
 
-    speak("I am Assistant. Please tell me how may I help you today?")
+    speak("I am Assistant. Please tell me how may I help you today,I am can what you need?")
 
 
 greeting()
@@ -103,7 +103,7 @@ while True:
 
     
     elif "who made you" in query:
-        speak("I was created by Bappy sir, a brilliant mind!")
+        speak("I was created by Shuvo sir, a brilliant mind!")
         logging.info("User asked about assistant's creator.")
 
     
