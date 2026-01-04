@@ -77,7 +77,7 @@ def greeting():
         speak("Good Evening sir! How are you doing?")
     
 
-    speak("I am Assistant. Please tell me how may I help you today,I am can what you need?")
+    speak("I am Assistant. Please tell me how may I help you today,I am help what you need?")
 
 
 greeting()
